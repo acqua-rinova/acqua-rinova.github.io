@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <title>Products have moved to Solutions | Acqua Rinova Group</title>
+  <!-- /products/ moved to /solutions/ in December 2026. This page keeps old links working.
+       Old section links (for example /products/#blue-core) go to the matching solution page. -->
+  <script>
+    (function () {
+      var map = {"blue-core": "/solutions/blue-core/", "blue-harvest": "/solutions/blue-harvest/", "nexus": "/solutions/rinova-nexus/", "blue-transform": "/solutions/blue-transform/", "wris": "/solutions/wris/", "roots-and-rows": "/solutions/blue-harvest/#roots-and-rows", "nexus-platform": "/solutions/rinova-nexus/#nexus-platform", "immune-system": "/solutions/blue-transform/#immune-system"};
+      var target = map[window.location.hash.slice(1)];
+      window.location.replace(target || "/solutions/");
+    })();
+  </script>
+  <meta http-equiv="refresh" content="0; url=/solutions/">
+  <link rel="canonical" href="https://arinova.co.za/solutions/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main id="main" class="section">
+    <div class="wrap redirect-note">
+      <h1>Our products are now our solutions.</h1>
+      <p>This page has moved. If you are not taken there automatically, go to <a href="/solutions/">Solutions</a>.</p>
+      <ul class="link-list">
+        <li><a href="/solutions/wris/">Water Risk Immune System (WRIS)</a></li>
+        <li><a href="/solutions/blue-core/">Blue Core Solutions</a></li>
+        <li><a href="/solutions/blue-harvest/">Blue Harvest Projects</a></li>
+        <li><a href="/solutions/rinova-nexus/">Rinova Nexus</a></li>
+        <li><a href="/solutions/blue-transform/">Blue Transform</a></li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>

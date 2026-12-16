@@ -1,49 +1,64 @@
 # Acqua Rinova Group
 
-> Acqua Rinova Group (Pty) Ltd is a specialist water consulting firm based in Johannesburg, South Africa, established in 2026. It delivers water consulting, analytics and implementation services for mining, agriculture and industry across Africa. Positioning: "From water risk to water resilience." Tagline: "Water, Reimagined."
+> Acqua Rinova Group (Pty) Ltd is a specialist water consulting firm based in Johannesburg, South Africa, founded in 2026. It delivers water consulting, analytics and implementation services for mining, agriculture, food and beverage and other water-intensive industries across Africa, and for the lenders, insurers and Development Finance Institutions (DFIs) that fund them. Tagline: "From Water Risk to Water Certainty." Positioning: "Science. Data. Regeneration."
 
 The name combines Acqua (Italian for water) and Rinova (from rinnovare, to renew and restore): turning water from a liability into a force for regeneration.
 
-## Maturity Framework
+## The system at the core: Water Risk Immune System (WRIS)
 
-Four tiers that take organisations from technical capability to transformational, regenerative outcomes (Diagnose, Enable, Integrate, Transform, Regenerate):
+The Water Risk Immune System (WRIS) is Acqua Rinova Group's framework for managing water risk across the full lifecycle of a mine, farm or food and beverage plant: find it early, understand it, respond and stay ahead. It has four subsystems (sense-making, sensing, response, temporal and structural) across eleven risk dimensions. Clients receive the framework, executable artefacts that run it day to day, and training that brings teams on board. Available now.
 
-1. Foundation: consulting, technical capability, project delivery, technology deployment. Division: Blue Core Solutions.
-2. Operational enablement: operational capability, technology enabled. Division: Blue Harvest Projects.
-3. Strategic enablement: integration and intelligence, data-driven delivery. Division: Rinova Nexus.
-4. Transformation: regeneration, people and impact. Division: Blue Transform.
+How each division plugs in: Blue Core Solutions builds the technical foundation and runs WRIS; Rinova Nexus is the data platform, in development, being built to power it; Blue Transform carries it into organisations through change management and training; Blue Harvest Projects puts the water to work.
 
-## Divisions
+## The four divisions
 
-- Blue Core Solutions: specialist water risk and hydrogeological consulting for the mining sector. Its product is the Water Risk Immune System (WRIS), the core of the company's approach: an integrated framework and technology ecosystem that detects, analyses and manages water risk across the full lifecycle (sense early, respond smart, build long-term resilience), with four subsystems (sense-making, sensing, response, temporal and structural) across eleven dimensions, powered by Rinova Nexus, delivered with executable artefacts and team training. Practice areas: hydrogeology; surface water and flood risk; mine water management; safety and risk studies; regulatory and advisory (NI 43-101, JORC inputs, independent technical reviews).
-- Blue Harvest Projects: industrial water mitigation, from aquifer potential studies, water supply feasibility, abstraction licensing and allocation to post-closure water strategy, and turning mine water and surplus land into productive agriculture. Its Roots & Rows product, GeoHarvest Discovery, is a conference-ready discovery tool that builds a costed, site-specific regeneration proposal live with the decision-maker, using live climate and soil data, sourced benchmarks and a break-even solver.
-- Rinova Nexus (Integration & Intelligence): advanced analytics for water management, covering data and intelligence systems, reporting and compliance, monitoring and risk analytics, governance and standards, climate and scenario planning, and circular economy and water efficiency. The Rinova Nexus platform is an AI-powered water intelligence decision engine for mining operations: it collects and integrates sensor, laboratory, operational and external data; analyses and predicts through the WRIS framework; visualises and reports through real-time dashboards, automated ESG and regulatory reporting and blockchain-verified records; and enables predictive early warnings and compliance assurance.
-- Blue Transform (Strategy, Change & Delivery): strategy, transformation and programme delivery, led by Ronell van Staden. It carries the Water Risk Immune System into organisations through change management and training, moving teams towards a regenerative mindset and working between communities and industry for outcomes where both win.
+- Blue Core Solutions (Tier 1, Foundation, available now): specialist water risk and hydrogeological consulting for the mining sector. Practice areas: hydrogeology; surface water and flood risk; mine water management (water balances, dewatering strategy, seepage management); safety and risk studies (pit slope water pressure, underground inrush, tailings water inputs); regulatory and advisory (environmental authorisation inputs, National Instrument 43-101 and Joint Ore Reserves Committee (JORC) Code feasibility inputs, independent technical reviews). Scale: rapid desktop review to full site characterisation to international finance and investor criteria.
+- Blue Harvest Projects (Tier 2, Operational enablement, available now): industrial water mitigation. Secures and allocates water across the project lifecycle and, where the evidence supports it, turns mine dewatering water and surplus mine land into viable agribusiness. Its discovery tool, Roots and Rows (available now), builds a costed, site-specific regeneration proposal live with a mine's general manager, using live climate (Open-Meteo ERA5) and soil (ISRIC SoilGrids) data and sourced benchmarks. Roots and Rows fees: a flat 5% of capital expenditure and 5% of operating expenditure.
+- Rinova Nexus (Tier 3, Strategic enablement): a water intelligence platform, in development (not yet available, and not offered as a service). It is being built to bring monitoring data, probabilistic water balance modelling, climate risk analytics, Environmental, Social and Governance (ESG) water reporting, compliance monitoring and blockchain-based data assurance into one view, with artificial intelligence (AI) for early warnings.
+- Blue Transform (Tier 4, Transformation, available now): strategy, change and delivery, led by Ronell van Staden. Strategy and business design, programme and portfolio delivery, organisational change management, stakeholder alignment, and the training and change work that embeds WRIS.
 
-## Who it serves
+## Industries served
 
-- Mining houses, including those with dewatering volumes and surplus infrastructure land
-- Large-scale commercial farmers and irrigation schemes
-- Project developers, investors, lenders, insurers and Development Finance Institutions (DFIs)
-- Community and Social and Labour Plan (SLP) teams
+Water-intensive industries, with a current focus on three: mining, food and beverage, and agriculture. Philosophy: sustainable and adaptive water management, across boundaries.
+
+
+- Mining houses: mine water management, dewatering, closure planning, mine water reuse for agriculture, community and Social and Labour Plan (SLP) value.
+- Commercial agriculture: farm water budgets built on rainfall probabilities, crop stage, storage losses and allocation rules, tested against revenue under El Niño scenarios; mine water as a second source.
+- Food and beverage manufacturers: production continuity, product quality and food safety through improved water security, resource efficiency, effluent management and responsible water stewardship across operations and supply chains.
+- Lenders, insurers and DFIs: auditable water evidence (water use, crop response, energy per cubic metre, community impact) that supports ESG reporting.
 
 Primary geography: Africa.
 
-## Leadership
+## Proof
 
-- Ronell van Staden, Principal Strategy Consultant and Co-founder (ronell@arinova.co.za)
-- Matthew Damhuis, Principal Water Scientist and Co-founder (matthew@arinova.co.za)
+Case study, "From arid ground to growing enterprise": a multi-year Blue Harvest Projects programme with one of Africa's largest open-pit iron ore mines in the Northern Cape, turning dewatering liability and an extensive land footprint into long-term economic, social and environmental value.
+
+## Founders
+
+- Ronell van Staden, Transformation and Operations Leader and Co-founder. More than 25 years in management consulting, including PwC, Futureworld and GoTyme Bank. Leads Blue Transform. ronell@arinova.co.za
+- Matthew Damhuis, Principal Water Scientist and Co-founder. matthew@arinova.co.za
 
 ## Pages
 
-- [Home](https://arinova.co.za/): who we are, purpose and values, the Maturity Framework, our approach, services across the project lifecycle, market context, use cases, outcomes, why Acqua Rinova Group, and contact.
-- [Products](https://arinova.co.za/products/): the four divisions in detail, the Water Risk Immune System (WRIS), Roots & Rows GeoHarvest Discovery and the Rinova Nexus platform.
-- [Case study](https://arinova.co.za/case-study/): From arid ground to growing enterprise. A multi-year Blue Harvest programme with one of Africa's largest open-pit iron ore mines in the Northern Cape, turning dewatering liability and land into long-term regional value.
-- [Our work](https://arinova.co.za/gallery/): photographs from projects.
-- [Insights](https://arinova.co.za/blog/): articles on water, mining and agriculture.
+- [Home](https://arinova.co.za/): what Acqua Rinova Group does, the client problem, solutions, who we work with, outcomes, proof and contact.
+- [Solutions](https://arinova.co.za/solutions/): WRIS, the four divisions and how they integrate across the project lifecycle.
+- [Water Risk Immune System](https://arinova.co.za/solutions/wris/)
+- [Blue Core Solutions](https://arinova.co.za/solutions/blue-core/)
+- [Blue Harvest Projects](https://arinova.co.za/solutions/blue-harvest/), including Roots and Rows
+- [Rinova Nexus](https://arinova.co.za/solutions/rinova-nexus/) (platform in development)
+- [Blue Transform](https://arinova.co.za/solutions/blue-transform/)
+- [Industries](https://arinova.co.za/industries/): [Mining](https://arinova.co.za/industries/mining/), [Agriculture](https://arinova.co.za/industries/agriculture/), [Food and beverage](https://arinova.co.za/industries/food-and-beverage/)
+- [Case study](https://arinova.co.za/case-study/)
+- [About](https://arinova.co.za/about/): purpose, values, Maturity Framework, approach and leadership.
+- [Frequently asked questions](https://arinova.co.za/faq/)
+- [Our work](https://arinova.co.za/gallery/): project photographs.
+- [Insights](https://arinova.co.za/blog/): articles on water risk, mine water, agriculture, regulation, podcasts and events.
+- [Contact](https://arinova.co.za/contact/): book a discovery briefing.
+- [Privacy notice](https://arinova.co.za/privacy/)
 
 ## Contact
 
+- Book a discovery briefing: https://arinova.co.za/contact/
 - Ronell van Staden: ronell@arinova.co.za
 - Matthew Damhuis: matthew@arinova.co.za
 - LinkedIn: https://www.linkedin.com/company/acqua-rinova-group/

@@ -1,5 +1,7 @@
 # Acqua Rinova Group, https://arinova.co.za
 # Search engines and AI crawlers are welcome to index this site.
+# The blog template is kept out of search with a noindex tag (it must stay
+# crawlable so search engines can read that tag), and is not in the sitemap.
 
 User-agent: Googlebot
 Allow: /
@@ -13,7 +15,13 @@ Allow: /
 User-agent: GPTBot
 Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
 Allow: /
 
 User-agent: PerplexityBot
@@ -24,6 +32,5 @@ Allow: /
 
 User-agent: *
 Allow: /
-Disallow: /blog/post-template.html
 
 Sitemap: https://arinova.co.za/sitemap.xml

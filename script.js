@@ -12,7 +12,7 @@ var ARG_SETTINGS = {
   // Replace PORTAL_ID and FORM_GUID with the two numbers from your HubSpot form
   // (see HUBSPOT-SETUP.md). Nothing else needs changing.
   FORM_PROVIDER: "hubspot",
-  FORM_ENDPOINT: "https://api.hsforms.com/submissions/v3/integration/submit/[TO BE SUPPLIED: PORTAL_ID]/[TO BE SUPPLIED: FORM_GUID]",
+  FORM_ENDPOINT: "https://api.hsforms.com/submissions/v3/integration/submit/248396641/63af890e-9b37-4c01-bc80-bb7b1fd91665",
 
   // Website field -> HubSpot contact property (internal name). Change the right-hand
   // side only if HubSpot gave a property a different internal name.

@@ -8,13 +8,13 @@ The name combines Acqua (Italian for water) and Rinova (from rinnovare, to renew
 
 The Water Risk Immune System (WRIS) is Acqua Rinova Group's framework for managing water risk across the full lifecycle of a mine, farm or food and beverage plant: find it early, understand it, respond and stay ahead. It has four subsystems (sense-making, sensing, response, temporal and structural) across eleven risk dimensions. Clients receive the framework, executable artefacts that run it day to day, and training that brings teams on board. Available now.
 
-How each division plugs in: Blue Core Solutions builds the technical foundation and runs WRIS; Rinova Nexus is the data platform, in development, being built to power it; Blue Transform carries it into organisations through change management and training; Blue Harvest Projects puts the water to work.
+WRIS is the company-wide framework: it originates in Blue Core and runs through every maturity layer, all the way to Blue Transform. How each division plugs in: Blue Core builds the technical foundation and is where WRIS originates; Blue Rinova Analytics is building its Rinova Nexus platform, in development, to power it; Blue Transform carries it into organisations through change management and training; Blue Harvest puts the water to work.
 
 ## The four divisions
 
-- Blue Core Solutions (Tier 1, Foundation, available now): specialist water risk and hydrogeological consulting for the mining sector. Practice areas: hydrogeology; surface water and flood risk; mine water management (water balances, dewatering strategy, seepage management); safety and risk studies (pit slope water pressure, underground inrush, tailings water inputs); regulatory and advisory (environmental authorisation inputs, National Instrument 43-101 and Joint Ore Reserves Committee (JORC) Code feasibility inputs, independent technical reviews). Scale: rapid desktop review to full site characterisation to international finance and investor criteria.
-- Blue Harvest Projects (Tier 2, Operational enablement, available now): industrial water mitigation. Secures and allocates water across the project lifecycle and, where the evidence supports it, turns mine dewatering water and surplus mine land into viable agribusiness. Its discovery tool, Roots and Rows (available now), builds a costed, site-specific regeneration proposal live with a mine's general manager, using live climate (Open-Meteo ERA5) and soil (ISRIC SoilGrids) data and sourced benchmarks. Roots and Rows fees: a flat 5% of capital expenditure and 5% of operating expenditure.
-- Rinova Nexus (Tier 3, Strategic enablement): a water intelligence platform, in development (not yet available, and not offered as a service). It is being built to bring monitoring data, probabilistic water balance modelling, climate risk analytics, Environmental, Social and Governance (ESG) water reporting, compliance monitoring and blockchain-based data assurance into one view, with artificial intelligence (AI) for early warnings.
+- Blue Core (Tier 1, Foundation, available now): specialist water risk and hydrogeological consulting for the mining sector. Practice areas: hydrogeology; surface water and flood risk; mine water management (water balances, dewatering strategy, seepage management); safety and risk studies (pit slope water pressure, underground inrush, tailings water inputs); regulatory and advisory (environmental authorisation inputs, National Instrument 43-101 and Joint Ore Reserves Committee (JORC) Code feasibility inputs, independent technical reviews). Scale: rapid desktop review to full site characterisation to international finance and investor criteria.
+- Blue Harvest (Tier 2, Operational enablement, available now): industrial water mitigation. Secures and allocates water across the project lifecycle and, where the evidence supports it, turns mine dewatering water and surplus mine land into viable agribusiness. Its discovery tool, Roots and Rows (available now), builds a costed, site-specific regeneration proposal live with a mine's general manager, using live climate (Open-Meteo ERA5) and soil (ISRIC SoilGrids) data and sourced benchmarks. Roots and Rows fees: a flat 5% of capital expenditure and 5% of operating expenditure.
+- Blue Rinova Analytics (Tier 3, Strategic enablement): the analytics division. Its solution is Rinova Nexus, a water intelligence platform, in development (not yet available, and not offered as a service). It is being built to bring monitoring data, probabilistic water balance modelling, climate risk analytics, Environmental, Social and Governance (ESG) water reporting, compliance monitoring and blockchain-based data assurance into one view, with artificial intelligence (AI) for early warnings.
 - Blue Transform (Tier 4, Transformation, available now): strategy, change and delivery, led by Ronell van Staden. Strategy and business design, programme and portfolio delivery, organisational change management, stakeholder alignment, and the training and change work that embeds WRIS.
 
 ## Industries served
@@ -31,7 +31,7 @@ Primary geography: Africa.
 
 ## Proof
 
-Case study, "From arid ground to growing enterprise": a multi-year Blue Harvest Projects programme with one of Africa's largest open-pit iron ore mines in the Northern Cape, turning dewatering liability and an extensive land footprint into long-term economic, social and environmental value.
+Case study, "From arid ground to growing enterprise": a multi-year Blue Harvest programme with one of Africa's largest open-pit iron ore mines in the Northern Cape, turning dewatering liability and an extensive land footprint into long-term economic, social and environmental value.
 
 ## Founders
 
@@ -43,9 +43,9 @@ Case study, "From arid ground to growing enterprise": a multi-year Blue Harvest 
 - [Home](https://arinova.co.za/): what Acqua Rinova Group does, the client problem, solutions, who we work with, outcomes, proof and contact.
 - [Solutions](https://arinova.co.za/solutions/): WRIS, the four divisions and how they integrate across the project lifecycle.
 - [Water Risk Immune System](https://arinova.co.za/solutions/wris/)
-- [Blue Core Solutions](https://arinova.co.za/solutions/blue-core/)
-- [Blue Harvest Projects](https://arinova.co.za/solutions/blue-harvest/), including Roots and Rows
-- [Rinova Nexus](https://arinova.co.za/solutions/rinova-nexus/) (platform in development)
+- [Blue Core](https://arinova.co.za/solutions/blue-core/)
+- [Blue Harvest](https://arinova.co.za/solutions/blue-harvest/), including Roots and Rows
+- [Blue Rinova Analytics: Rinova Nexus](https://arinova.co.za/solutions/rinova-nexus/) (platform in development)
 - [Blue Transform](https://arinova.co.za/solutions/blue-transform/)
 - [Industries](https://arinova.co.za/industries/): [Mining](https://arinova.co.za/industries/mining/), [Agriculture](https://arinova.co.za/industries/agriculture/), [Food and beverage](https://arinova.co.za/industries/food-and-beverage/)
 - [Case study](https://arinova.co.za/case-study/)

@@ -67,8 +67,26 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arinova.co.za/case-study/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://arinova.co.za/case-studies/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arinova.co.za/case-studies/desert-farming-enterprise/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arinova.co.za/case-studies/coal-siding-sulphate-plume/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arinova.co.za/case-studies/regional-coal-groundwater-model/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

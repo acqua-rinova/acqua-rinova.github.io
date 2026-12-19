@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.className += " js";</script>
+  <title>Coal Siding Groundwater Model Case Study | Acqua Rinova Group</title>
+  <meta name="description" content="A first MODFLOW 6 groundwater model for a coal rail siding in Mpumalanga: tracing a sulphate plume to its source, ranking mitigation and siting a supply borehole.">
+  <link rel="canonical" href="https://arinova.co.za/case-studies/coal-siding-sulphate-plume/">
+  <meta name="theme-color" content="#FFFFFF">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Acqua Rinova Group">
+  <meta property="og:locale" content="en_ZA">
+  <meta property="og:url" content="https://arinova.co.za/case-studies/coal-siding-sulphate-plume/">
+  <meta property="og:title" content="Coal Siding Groundwater Model Case Study | Acqua Rinova Group">
+  <meta property="og:description" content="A first MODFLOW 6 groundwater model for a coal rail siding in Mpumalanga: tracing a sulphate plume to its source, ranking mitigation and siting a supply borehole.">
+  <meta property="og:image" content="https://arinova.co.za/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Acqua Rinova Group. From Water Risk to Water Certainty. Science. Data. Regeneration.">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Coal Siding Groundwater Model Case Study | Acqua Rinova Group">
+  <meta name="twitter:description" content="A first MODFLOW 6 groundwater model for a coal rail siding in Mpumalanga: tracing a sulphate plume to its source, ranking mitigation and siting a supply borehole.">
+  <meta name="twitter:image" content="https://arinova.co.za/assets/og-image.png">
+  <meta name="twitter:image:alt" content="Acqua Rinova Group. From Water Risk to Water Certainty. Science. Data. Regeneration.">
+
+  <!-- Favicons -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/brand-images.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://arinova.co.za/#organization",
+      "name": "Acqua Rinova Group",
+      "legalName": "Acqua Rinova Group (Pty) Ltd",
+      "url": "https://arinova.co.za/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://arinova.co.za/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://arinova.co.za/assets/og-image.png",
+      "slogan": "From Water Risk to Water Certainty",
+      "description": "Acqua Rinova Group is a specialist water consulting firm delivering water consulting, analytics and implementation services for mining, agriculture, food and beverage and other water-intensive industries across Africa, and the institutions that fund them.",
+      "foundingDate": "2026",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Johannesburg",
+        "addressCountry": "ZA"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Africa"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/acqua-rinova-group/"
+      ],
+      "email": "ronell@arinova.co.za",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "ronell@arinova.co.za",
+          "areaServed": "Africa",
+          "availableLanguage": [
+            "en"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "technical support",
+          "email": "matthew@arinova.co.za",
+          "areaServed": "Africa",
+          "availableLanguage": [
+            "en"
+          ]
+        }
+      ],
+      "knowsAbout": [
+        "Hydrogeology",
+        "Mine water management",
+        "Mine dewatering strategy",
+        "Surface water and flood risk",
+        "Water risk analytics",
+        "Probabilistic water balance modelling",
+        "Climate risk analytics",
+        "ESG water reporting",
+        "Mine closure water planning",
+        "Mine water reuse for agriculture",
+        "Water Risk Immune System (WRIS)",
+        "Organisational change management"
+      ],
+      "founder": [
+        {
+          "@type": "Person",
+          "@id": "https://arinova.co.za/about/#ronell-van-staden",
+          "name": "Ronell van Staden",
+          "jobTitle": "Transformation and Operations Leader"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://arinova.co.za/about/#matthew-damhuis",
+          "name": "Matthew Damhuis",
+          "jobTitle": "Principal Water Scientist"
+        }
+      ],
+      "brand": [
+        {
+          "@type": "Brand",
+          "name": "Water Risk Immune System (WRIS)"
+        },
+        {
+          "@type": "Brand",
+          "name": "Blue Core"
+        },
+        {
+          "@type": "Brand",
+          "name": "Blue Harvest"
+        },
+        {
+          "@type": "Brand",
+          "name": "Roots and Rows"
+        },
+        {
+          "@type": "Brand",
+          "name": "Rinova Nexus"
+        },
+        {
+          "@type": "Brand",
+          "name": "Blue Transform"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://arinova.co.za/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Case studies",
+          "item": "https://arinova.co.za/case-studies/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Blue Core Solutions",
+          "item": "https://arinova.co.za/solutions/blue-core/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Tracing a sulphate plume to its source at a coal rail siding",
+          "item": "https://arinova.co.za/case-studies/coal-siding-sulphate-plume/"
+        }
+      ],
+      "@id": "https://arinova.co.za/case-studies/coal-siding-sulphate-plume/#breadcrumb"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://arinova.co.za/case-studies/coal-siding-sulphate-plume/#article",
+      "headline": "Tracing a sulphate plume to its source at a coal rail siding",
+      "description": "A first MODFLOW 6 groundwater model for a coal rail siding in Mpumalanga: tracing a sulphate plume to its source, ranking mitigation and siting a supply borehole.",
+      "url": "https://arinova.co.za/case-studies/coal-siding-sulphate-plume/",
+      "inLanguage": "en-ZA",
+      "datePublished": "2026-12-18",
+      "author": {
+        "@id": "https://arinova.co.za/#organization"
+      },
+      "publisher": {
+        "@id": "https://arinova.co.za/#organization"
+      },
+      "about": [
+        "Blue Core Solutions",
+        "Groundwater modelling"
+      ],
+      "image": "https://arinova.co.za/assets/og-image.png"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="/" aria-label="Acqua Rinova Group, home"><img src="/assets/logo-mark-96.webp" alt="" width="30" height="37">Acqua Rinova</a>
+      <nav aria-label="Primary">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
+        <ul class="nav-list" id="primary-menu">
+          <li><a href="/solutions/">Solutions</a></li>
+          <li><a href="/industries/">Industries</a></li>
+          <li><a href="/case-studies/" aria-current="true">Case studies</a></li>
+          <li><a href="/blog/">Insights</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a class="nav-cta" href="/contact/" data-track-briefing>Book a briefing</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="breadcrumb wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/case-studies/">Case studies</a></li><li><a href="/solutions/blue-core/">Blue Core Solutions</a></li><li><span aria-current="page">Tracing a sulphate plume to its source at a coal rail siding</span></li></ol></nav>
+    <section class="cs-hero cs-story band" aria-labelledby="cs-title">
+      <div class="wrap">
+        <p class="eyebrow eyebrow-light">Case study &middot; Blue Core Solutions</p>
+        <h1 id="cs-title">Tracing a sulphate plume to its source at a coal rail siding</h1>
+        <p class="cs-sub">Building the first numerical groundwater model for a coal stockpile and rail loading facility, then using it to rank mitigation options and site a new supply borehole. Mpumalanga, South Africa.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-label="Key figures" style="padding-top:clamp(2rem,4vw,3rem);padding-bottom:clamp(2rem,4vw,3rem)">
+      <div class="wrap">
+        <ul class="csx-figures"><li><strong>242 km²</strong><span>new MODFLOW 6 model, 4 layers, ~10 m cells on site</span></li><li><strong>6.3%</strong><span>scaled RMSE on head changes vs a 10% target</span></li><li><strong>Class 2</strong><span>calibration and prediction; Class 1 overall (data-limited)</span></li><li><strong>33%</strong><span>narrower closure plume forecast with 7 new monitoring points</span></li></ul>
+      </div>
+    </section>
+
+    <section id="challenge" class="section" aria-labelledby="challenge-title">
+      <div class="wrap csx-twocol">
+        <div>
+          <h2 id="challenge-title" class="cs-h2">The challenge.</h2>
+          <p class="cs-text">A coal stockpile and rail loading siding must update its groundwater model every year under its water use licence. No numerical model existed: an earlier assessment was done without one, and the regional model of the client&#x27;s mines stops about 8 km short of the siding.</p><p class="cs-text">Monitoring since 2013 showed a stockpile chloride signature, sulphate of up to 1,410 mg/l in one borehole, and a sharp rise in chloride and then sulphate at a borehole beside a natural pan. The client needed to know which source was feeding the plume and how to stop it.</p>
+          <h3>Working with the data available</h3>
+          <ul class="tick-list"><li>No site aquifer tests or borehole logs</li><li>Collar elevations from a terrain model (±7.8 m)</li><li>Abstraction unmetered and screen depths unknown</li><li>No seepage, pond or pan flux measurements</li></ul>
+        </div>
+        <aside class="cs-glance" aria-label="Project snapshot">
+          <h2>Project snapshot</h2>
+          <dl><div><dt>Client</dt><dd>Coal producer, with ARG appointed as specialist modeller to an environmental consultancy</dd></div><div><dt>Setting</dt><dd>Mpumalanga, South Africa. Thin Karoo sediments over shallow granite, beside a natural pan</dd></div><div><dt>Driver</dt><dd>Water use licence condition requiring an annual model update</dd></div><div><dt>Scope</dt><dd>Conceptual model, new flow and transport model, seven scenarios, borehole siting and data worth analysis</dd></div><div><dt>Delivered by</dt><dd>Blue Core Solutions, 2026</dd></div></dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="questions" class="section section-alt" aria-labelledby="needs-title">
+      <div class="wrap">
+        <h2 id="needs-title" class="section-title">What the site needed to know.</h2>
+        <ul class="csx-needs"><li><h3>The sulphate plume</h3><p>How far will sulphate spread and how long will it persist after closure? Does any of it reach the pan?</p></li><li><h3>The response</h3><p>Which measures will shrink the plume? Can the supply borehole intercept it, and where would a new production borehole draw clean water?</p></li></ul>
+        <figure class="csx-figure"><a href="/assets/case-studies/siding-model-grid.webp" target="_blank" rel="noopener" aria-label="Open the full-size figure"><img src="/assets/case-studies/siding-model-grid.webp" width="980" height="766" alt="Map of the model domain showing a Voronoi grid that is fine over the site and coarser regionally, with river, general head boundary and drain cells marked" loading="lazy" decoding="async"></a><figcaption>Figure 1: Model domain, Voronoi grid (about 10 m cells over the site, grading to about 200 m regionally) and boundary conditions.</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="approach" class="section" aria-labelledby="approach-title">
+      <div class="wrap">
+        <h2 id="approach-title" class="section-title">Our approach.</h2>
+        <div class="csx-approach">
+          <ol class="csx-steps"><li><h3>Conceptual model first</h3><p>Reviewed monitoring since 2013, the licence and earlier reports. Regional water levels confirmed north-easterly flow, and rainfall was taken from the grid cell at the siding.</p></li><li><h3>A new MODFLOW 6 model</h3><p>Built with ARGWM, our in-house model builder: four layers on a Voronoi grid, coupled sulphate and chloride transport, and particle tracking for capture zones.</p></li><li><h3>Two-stage calibration</h3><p>PEST++ GLM calibrated heads and showed which parameters the data could resolve. PEST++ IES then matched heads, sulphate and chloride together, leaving 135 realisations.</p></li><li><h3>Scenarios across the ensemble</h3><p>Seven scenarios, from pond lining and a stockpile liner to interception pumping and three closure dates, each run on all 135 realisations to 100 years after closure.</p></li><li><h3>Data worth</h3><p>pyEMU ranked candidate field measurements by how much each would narrow the forecasts. The recommended monitoring plan follows that ranking.</p></li></ol>
+          <figure class="csx-figure"><a href="/assets/case-studies/siding-sulphate-breakthrough.webp" target="_blank" rel="noopener" aria-label="Open the full-size figure"><img src="/assets/case-studies/siding-sulphate-breakthrough.webp" width="645" height="694" alt="Four stacked charts of simulated sulphate concentration over time at different monitoring points, each showing ensemble ranges for several scenarios" loading="lazy" decoding="async"></a><figcaption>Figure 2: Simulated SO4 Breakthrough Curves</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="section section-alt" aria-labelledby="results-title">
+      <div class="wrap">
+        <h2 id="results-title" class="section-title">What the model showed.</h2>
+        <ul class="csx-results"><li><strong>5×</strong><p>The stockpile supplies ~30 kg/day of sulphate, five times the load from the ponds and culvert combined. The pan receives almost none of it from the plume.</p></li><li><strong>0.29 km²</strong><p>Status quo plume above 250 mg/l at closure, reaching ~587 m from the stockpile and still growing 100 years later if the stockpile stays unlined.</p></li><li><strong>&lt;0.01 km²</strong><p>Plume area 100 years after closure once the stockpile is lined or removed. Lining the ponds and stopping the culvert only cuts the closure plume from 0.29 to 0.25 km².</p></li><li><strong>4 of 6</strong><p>Candidate supply borehole sites that sustain 1 l/s at background sulphate. The two previously proposed sites failed on yield or water quality.</p></li></ul>
+      </div>
+    </section>
+
+    <section id="gained" class="section" aria-labelledby="gained-title">
+      <div class="wrap">
+        <h2 id="gained-title" class="section-title">What the client gained.</h2>
+        <ul class="tick-list"><li>A first model for the site, scripted end to end so it can be rebuilt for each annual licence update</li><li>Mitigation ranked by effect, with a stockpile liner or hardstand and removal at closure ahead of pond lining</li><li>Interception pumping quantified at ~19 kg/day of sulphate, about 30% of the site load, for as long as it runs</li><li>A monitoring plan ranked by data worth, starting with a collar survey, a meter on the supply borehole and new boreholes on the plume axis</li></ul>
+        <h3 class="cs-h3">Tools and standards.</h3>
+        <ul class="csx-tools"><li>MODFLOW 6</li><li>ARGWM</li><li>PEST++ GLM</li><li>PEST++ IES</li><li>pyEMU</li><li>FloPy</li><li>QGIS</li><li>Australian Groundwater Modelling Guidelines</li></ul>
+        <div class="csx-download">
+          <p><strong>Download the two-page case study.</strong> The original PDF, as issued by Blue Core Solutions (1.6 MB).</p>
+          <a class="button" href="/assets/case-studies/ARG_Case_Study_-_Coal_Siding_Groundwater_Model_2pg_-_A4.pdf" data-track-download download="ARG_Case_Study_-_Coal_Siding_Groundwater_Model_2pg_-_A4.pdf">Download the PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="more" class="section" aria-labelledby="more-title">
+      <div class="wrap">
+        <h2 id="more-title" class="section-title">More case studies.</h2>
+        <ul class="resource-list"><li><strong>One groundwater model for an active mine and a closing one</strong><p>Blue Core Solutions</p><a class="text-link" href="/case-studies/regional-coal-groundwater-model/">Read the case study</a></li><li><strong>We built a commercial farming enterprise in the desert with a mine. Here is the story.</strong><p>Blue Harvest</p><a class="text-link" href="/case-studies/desert-farming-enterprise/">Read the case study</a></li></ul>
+        <p class="section-more"><a class="text-link" href="/case-studies/">All case studies by division</a></p>
+      </div>
+    </section>
+
+    <section class="section band cta-band" aria-labelledby="cta-title">
+      <div class="wrap split">
+        <h2 id="cta-title">Facing a groundwater model update for your water use licence or closure plan?</h2>
+        <div>
+          <p class="band-lead">Talk to Matthew Damhuis, Co-Founder &amp; Principal Water Scientist (Pr.Sci.Nat.).</p>
+          <p class="contact-actions"><a class="button button-light" href="/contact/?interest=blue-core" data-track-briefing>Book a discovery briefing</a> <a class="text-link text-link-light" href="mailto:matthew@arinova.co.za?subject=Groundwater%20model%20update">matthew@arinova.co.za</a> <a class="text-link text-link-light" href="tel:+27826840801">+27 82 684 0801</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <strong>Acqua Rinova Group</strong>
+          <p class="footer-tagline">From Water Risk to Water Certainty.</p>
+          <p class="footer-position">Science. Data. Regeneration.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <ul>
+            <li><a href="/solutions/">Solutions</a></li>
+            <li><a href="/industries/">Industries</a></li>
+            <li><a href="/case-studies/">Case studies</a></li>
+            <li><a href="/gallery/">Our work</a></li>
+            <li><a href="/blog/">Insights</a></li>
+            <li><a href="/faq/">Questions</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/contact/" data-track-briefing>Book a briefing</a></li>
+            <li><a href="/privacy/">Privacy notice</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-inner">
+        <p>Acqua Rinova Group (Pty) Ltd, Johannesburg. <a href="mailto:ronell@arinova.co.za">ronell@arinova.co.za</a> &middot; <a href="mailto:matthew@arinova.co.za">matthew@arinova.co.za</a></p>
+        <p><a class="social-link" href="https://www.linkedin.com/company/acqua-rinova-group/" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>Follow us on LinkedIn</span></a></p>
+        <p>&copy; <span data-year>2026</span> Acqua Rinova Group (Pty) Ltd &middot; <button class="link-button" type="button" data-cookie-settings>Cookie settings</button></p>
+      </div>
+    </div>
+  </footer>
+  <script src="/script.js" defer></script>
+</body>
+</html>

@@ -31,7 +31,10 @@ Primary geography: Africa.
 
 ## Proof
 
-Case study, "From arid ground to growing enterprise": a multi-year Blue Harvest programme with one of Africa's largest open-pit iron ore mines in the Northern Cape, turning dewatering liability and an extensive land footprint into long-term economic, social and environmental value.
+Case studies, grouped by division (https://arinova.co.za/case-studies/):
+- Blue Core Solutions, "Tracing a sulphate plume to its source at a coal rail siding": the first numerical groundwater model (MODFLOW 6) for a coal stockpile and rail loading facility in Mpumalanga, used to rank mitigation options and site a new supply borehole. The stockpile supplies about five times the sulphate load of the ponds and culvert combined.
+- Blue Core Solutions, "One groundwater model for an active mine and a closing one": converting, recalibrating and extending the regional groundwater flow and sulphate transport model for two coal operations in Mpumalanga, with a 250-run CMIP6 climate ensemble. Decant at the larger closure-phase workings is placed between 2032 and 2039.
+- Blue Harvest, "We built a commercial farming enterprise in the desert with a mine. Here is the story.": a multi-year Blue Harvest programme with one of Africa's largest open-pit iron ore mines in the Northern Cape, turning dewatering liability and an extensive land footprint into long-term economic, social and environmental value. A full business case and commercial assessment covered high-value crops, high-tech hydroponic tunnels, smart protein development, and invasive plants and biochar. Key figures: 50,000 ha assessed, 1,200 ha identified and production-ready to farm, and the first 100 ha in production establishment; mine water put to productive use rising from 300 to 1,700 m³/day at mature planting; 400 jobs projected at maturity, with the first 10 established; a projected 21% internal rate of return at maturity, cash positive in year 11; 50% co-funding secured; four community small businesses ready to start at closure once the main business is mature; and an apprenticeship programme in its second year.
 
 ## Founders
 
@@ -48,7 +51,10 @@ Case study, "From arid ground to growing enterprise": a multi-year Blue Harvest 
 - [Blue Rinova Analytics: Rinova Nexus](https://arinova.co.za/solutions/rinova-nexus/) (platform in development)
 - [Blue Transform](https://arinova.co.za/solutions/blue-transform/)
 - [Industries](https://arinova.co.za/industries/): [Mining](https://arinova.co.za/industries/mining/), [Agriculture](https://arinova.co.za/industries/agriculture/), [Food and beverage](https://arinova.co.za/industries/food-and-beverage/)
-- [Case study](https://arinova.co.za/case-study/)
+- [Case studies](https://arinova.co.za/case-studies/): all case studies, grouped by division
+- [Case study: coal rail siding sulphate plume](https://arinova.co.za/case-studies/coal-siding-sulphate-plume/) (Blue Core Solutions)
+- [Case study: regional coal groundwater model](https://arinova.co.za/case-studies/regional-coal-groundwater-model/) (Blue Core Solutions)
+- [Case study: commercial farming enterprise with a mine](https://arinova.co.za/case-studies/desert-farming-enterprise/) (Blue Harvest)
 - [About](https://arinova.co.za/about/): purpose, values, Maturity Framework, approach and leadership.
 - [Frequently asked questions](https://arinova.co.za/faq/)
 - [Our work](https://arinova.co.za/gallery/): project photographs.

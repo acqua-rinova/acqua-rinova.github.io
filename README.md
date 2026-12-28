@@ -44,3 +44,8 @@ See the comment in gallery/index.html.
 
 ## Old links
 /products/ redirects to /solutions/; old section links such as /products/#blue-core go to the matching solution page. Home anchors #values, #framework and #approach go to /about/.
+
+## Dates on pages
+Each page shows "Last updated" near the top, and case studies show "Published" and "Updated".
+When you change a page's content, update its date in three places: the visible line, the
+"dateModified" value in the page's structured data, and the page's <lastmod> in sitemap.xml.

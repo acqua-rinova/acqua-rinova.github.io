@@ -1761,3 +1761,22 @@ a:hover { color: var(--accent-deep); }
 @media (min-width: 1000px) {
   .hero-inner > .hero-sub { max-width: 64%; }
 }
+
+/* Brand in main headings (Dec 2026): the brand line sits inside the H1
+   so search engines and AI tools read it as part of the heading. */
+.hero h1 .hero-brand { display: block; font-size: 1.05rem; line-height: 1.4; letter-spacing: normal; font-weight: 700; color: var(--accent); margin-bottom: 1.25rem; }
+@media (min-width: 760px) { .hero h1 .hero-brand { margin-bottom: clamp(0.5rem, 1.6vh, 1.25rem); } }
+@media (max-width: 759px) { .hero h1 .hero-brand { margin-bottom: 0.75rem; font-size: 0.95rem; } }
+.h1-brand { display: block; margin-top: 0.4rem; font-size: clamp(0.95rem, 1.6vw, 1.15rem); font-weight: 500; letter-spacing: 0.02em; line-height: 1.4; color: var(--muted); }
+.band .h1-brand, .cs-hero .h1-brand { color: #C7DCE3; }
+
+/* Case study author lines (Dec 2026) */
+.cs-byline { margin-top: 1.25rem; color: #C7DCE3; font-size: 0.98rem; }
+.cs-byline a { color: #FFFFFF; font-weight: 700; }
+.cs-byline .cs-linkedin { display: inline-flex; align-items: center; gap: 0.4rem; margin-left: 0.6rem; color: #7FD3E0; font-weight: 700; text-decoration: none; vertical-align: -2px; white-space: nowrap; }
+.cs-byline .cs-linkedin:hover span { text-decoration: underline; }
+.csx-links span a.csx-author { font-size: inherit; font-weight: 700; color: var(--accent); text-decoration: underline; }
+
+/* Published and updated dates (Dec 2026) */
+.page-updated { margin-top: 1rem; color: var(--muted); font-size: 0.88rem; }
+.cs-dates { margin-top: 0.6rem; color: #9FBFCB; font-size: 0.88rem; }
